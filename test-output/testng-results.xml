@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-03T16:22:52 IST" name="Suite" finished-at="2026-12-03T16:22:52 IST" duration-ms="57">
+    <groups>
+    </groups>
+    <test started-at="2026-12-03T16:22:52 IST" name="Test" finished-at="2026-12-03T16:22:52 IST" duration-ms="57">
+      <class name="Example.ReadDataFromXml">
+        <test-method signature="readData(org.testng.xml.XmlTest)[pri:0, instance:Example.ReadDataFromXml@59662a0b]" started-at="2026-12-03T16:22:52 IST" name="readData" finished-at="2026-12-03T16:22:52 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.xml.XmlTest@309f14c6]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- readData -->
+      </class> <!-- Example.ReadDataFromXml -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
